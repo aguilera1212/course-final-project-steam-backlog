@@ -1,2 +1,6 @@
 *.csv
 *.json
+data/games.csv
+data/PlayerCountHistoryPart1/
+data/PriceHistory/
+.venv/
