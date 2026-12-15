@@ -54,15 +54,17 @@ Release date: Fecha de lanzamiento
 
 ## Estructura del repositorio:
 
+```
 course-final-project-steam-backlog/
-├── README.md
-├── notebook.ipynb
-├── .gitignore
+├── README.md                        
+├── notebook.ipynb                   
+├── .gitignore                       
 └── data/
-    ├── applicationInformation.csv
-    ├── games.csv
-    ├── PriceHistory/
-    └── PlayerCountHistoryPart1/
+    ├── applicationInformation.csv   
+    ├── games.csv                     
+    ├── PriceHistory/                
+    └── PlayerCountHistoryPart1/     
+```
 
 
 ## Cómo correr el notebook:
