@@ -29,6 +29,7 @@ Somos analistas de datos de Steam y le presentamos a la gerencia si los usuarios
 - Período: datos actuales (versión descargada en diciembre de 2026).
 - Variables principales usadas:
 
+```
 Name: Nombre del juego 
 Estimated owners: Rango estimado de usuarios que tienen el juego (ej. "20000 - 50000")
 Price: Precio en dólares (tienda de EE.UU.)
@@ -37,6 +38,7 @@ Average playtime forever: Minutos de juego promedio
 Peak CCU: Máximo de jugadores conectados a la vez
 Genres: Géneros del juego
 Release date: Fecha de lanzamiento
+```
 
 > 2. Steam Games Dataset: Player count history, Price history (dataset complementario)
 
