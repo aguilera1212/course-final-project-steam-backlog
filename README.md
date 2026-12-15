@@ -56,14 +56,21 @@ Release date: Fecha de lanzamiento
 
 ```
 course-final-project-steam-backlog/
+
 ├── README.md                        
 ├── notebook.ipynb                   
 ├── .gitignore                       
-└── data/
-    ├── applicationInformation.csv   
-    ├── games.csv                     
-    ├── PriceHistory/                
-    └── PlayerCountHistoryPart1/     
+├── data/
+|    ├── applicationInformation.csv   
+|    ├── games.csv                     
+|    ├── PriceHistory/                
+|    └── PlayerCountHistoryPart1/
+└── visuals/
+     ├── gratis_o_pagos.png
+     ├── juegos_mas_influenciados_ofertas.png
+     ├── mas_caro_es_mas_jugado.png
+     ├── ofertas_influyen.png
+     └── popular_igual_mas_jugado.png
 ```
 
 
