@@ -131,7 +131,7 @@ Horas del jugador típico: Cuántas horas juega la persona típica que tiene el 
 
 % de juegos jugados: Qué % de juegos se juega 2 horas o más. Separa los juegos que se usan de verdad de los que "se probaron y se dejaron". El corte de 2 horas es el límite que pone Steam para devolver un juego. 
 
-Costo por hora: Cuántos dólares cuesta cada hora de juego (solo pagos). Une el lado de la compra con el del uso: muestra cuánto valor recibe el jugador por lo que pagó. 
+% de uso por precio: ¿Los jugadores utilizan sus juegos dependiendo cuanto pagaron por el?
 
 Aumento de jugadores en oferta: Cuánto % cambian los jugadores en los días de oferta frente a los días sin oferta. Mide si las ofertas generan uso, no solo ventas.
 
@@ -139,6 +139,8 @@ Aumento de jugadores en oferta: Cuánto % cambian los jugadores en los días de 
 Índice de uso repartido (mediana ÷ promedio de horas): daba resultados poco creíbles (un 100% en los juegos pagos). En el 17% de los juegos la mediana y el promedio eran iguales, lo que distorsionaba el cálculo.
 
 Jugadores activos cada 1.000 usuarios: daba valores tan bajos (0,006 y 0,02) que no permitían sacar conclusiones.
+
+Precio de juego por hora: nos gusto el dato pero resulto irrelevante para el estudio
 
 
 ## Visualizaciones:
